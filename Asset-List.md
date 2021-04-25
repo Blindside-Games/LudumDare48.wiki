@@ -11,10 +11,10 @@ Neutral enemies:
 
 Environment: 
 - [x] Sea floor x1
-- [ ] plants/ basic scatter x5
+- [ Cancelled] plants/ basic scatter x5
 
 Environment/Decorative assets: 
-- [ ] fish 3-5 different types with recolours.
+- [ Cancelled] fish 3-5 different types with recolours.
 
 Objective items/npc/assets: 
 - [x] Hull upgrade objective asset x4. 
