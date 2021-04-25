@@ -10,7 +10,7 @@ Neutral enemies:
 - [x] Shark Recolours x3
 
 Environment: 
-- [ ] Sea floor x1
+- [x] Sea floor x1
 - [ ] plants/ basic scatter x5
 
 Environment/Decorative assets: 
